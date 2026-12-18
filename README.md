@@ -6,7 +6,7 @@
 采用2.9英寸黑白电子墨水屏，配合三枚实体按键，支持离线学习、智能复习、单词默写、学习统计及无线在线升级。希望通过简单、专注的交互方式，让每一次碎片化时间都能成为有效的学习时间。
 
 本仓库用于发布墨习的系统固件、各科知识库及版本更新。
-[下载最新版本]((https://github.com/yikun4341-cpu/Ink_study_update/releases/tag/V1.1.1))
+[下载最新版本](https://github.com/yikun4341-cpu/Ink_study_update/releases/tag/V1.1.1)
 
 ---
 
@@ -179,7 +179,7 @@
 - 支持天气预报及低功耗休眠。
 - 支持系统固件及知识库在线更新。
 
-[查看全部发行版本]((https://github.com/yikun4341-cpu/Ink_study_update/releases/tag/V1.1.1))
+[查看全部发行版本](https://github.com/yikun4341-cpu/Ink_study_update/releases/tag/V1.1.1)
 
 ---
 
