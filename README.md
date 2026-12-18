@@ -199,3 +199,6 @@ QQ:1546512473
 [提交问题与建议](https://gitee.com/ccccboy/ink_study_update/issues)
 
 ---
+**Designed by C~c**
+
+**墨习 InkStudy**
